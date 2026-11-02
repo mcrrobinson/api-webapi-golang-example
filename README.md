@@ -2,20 +2,20 @@
 A template of communication between API and Web server in GoLang.
 
 ## Windows
-You'll need GoLang, to install it for linux follow the article here:
+You'll need GoLang, to install it for Windows follow the article here:
 
 https://golang.org/doc/install
 
 > :warning: **Assuming you're in the root folder of the repository.**
 ```
 cd WorkerService
-go build main.go -o WorkerService
+go build -o WorkerService.exe .
 .\WorkerService.exe
 ```
 Open another terminal and navigate back to the root of the repository.
 ```
 cd WebServer
-go build main.go -o WebServer
+go build -o WebServer.exe .
 .\WebServer.exe
 ```
 
@@ -26,9 +26,9 @@ https://golang.org/doc/install
 
 > :warning: **Assuming you're in the root folder of the repository.**
 ```
-cd WorkerService && go build main.go -o WorkerService && ./WorkerService
+cd WorkerService && go build -o WorkerService . && ./WorkerService
 ```
 Open another terminal and navigate back to the root of the repository.
 ```
-cd WebServer && go build main.go -o WebServer && ./WebServer
+cd WebServer && go build -o WebServer . && ./WebServer
 ```
